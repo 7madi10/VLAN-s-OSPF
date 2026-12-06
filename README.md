@@ -7,7 +7,7 @@ This project presents an enterprise network simulation built in **Cisco Packet T
 ---
 
 ## 🖼️ Network Topology
-![image](./image)
+![image](image.png)
 
 ---
 
